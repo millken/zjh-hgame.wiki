@@ -1,0 +1,1 @@
+index.html?logServerUrl=http%3a%2f%2f127.0.0.1%3a6020%2fdt.logs&serverIp=192.168.0.190
